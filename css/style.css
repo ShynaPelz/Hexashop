@@ -1,0 +1,665 @@
+* {
+    box-sizing: border-box;
+}
+
+.hero {
+    position: relative;
+}
+
+.overall {
+    margin-top: 150px;
+}
+
+.title {
+    font-size: 50px;
+}
+
+.product-type {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.hero-section-b {
+    color: white;
+    background-color: transparent;
+    padding: 9px 8px;
+    border: 2px solid;
+    border-radius: 4px;
+}
+
+.hero-section-b:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+}
+
+
+.ratings {
+    font-size: 13px;
+    color: #FFA92E;
+}
+
+.ship {
+    font-size: 23px;
+}
+
+#card-Slider {
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+.slider-card {
+    min-width: 260px;
+    flex: 0 0 350px;
+    scroll-snap-align: start;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 26px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+    z-index: 10;
+}
+
+.slider-btn.left {
+    left: -15px;
+}
+
+.slider-btn.right {
+    right: -15px;
+}
+
+.slider-btn:hover {
+    background: #000;
+    color: #fff;
+    transition: 1s;
+}
+
+.slider-btn1 {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 26px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+    z-index: 10;
+}
+
+.slider-btn1.left {
+    left: -15px;
+}
+
+.slider-btn1.right {
+    right: -15px;
+}
+
+.slider-btn1:hover {
+    background: #000;
+    color: #fff;
+    transition: 1s;
+}
+
+.slider-btn2 {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 26px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+    z-index: 10;
+}
+
+.slider-btn2.left {
+    left: -15px;
+}
+
+.abt-product {
+    font-size: 12px;
+    max-width: 83%;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.footer {
+    background-color: #1E1E1E;
+}
+
+.footer-titles {
+    font-size: 15px;
+    margin: 0px;
+}
+
+.footer-detail {
+    display: flex; 
+    flex-direction: column; 
+    gap: 6px;
+}
+
+.footer-contact {
+    display: flex; 
+    flex-direction: column;
+}
+
+.footer-details {
+    color: #55595c;
+    font-size: 14px;
+}
+
+.co {
+    display: flex;
+    flex-direction: row;
+}
+
+.kids-collections {
+    display: flex;
+    flex-direction: row;
+}
+
+.about-topic {
+    font-size: 50px;
+}
+
+.about-us {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.about-hex {
+    padding: 24px 24px;
+}
+
+.in-touch-text {
+    font-size: 50px;
+}
+
+.Contact-bttn {
+    color: black;
+    font-size: 14px;
+    background-color: white;
+    padding: 7px 5px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+.Contact-bttn:hover {
+    color: white;
+    background-color: black;
+    transition: 1s;
+}
+
+.Customer-support {
+    padding: 50px 50px;
+    text-align: justify;
+}
+
+.card-text {
+    font-size: 14px; 
+    line-height: 17px;
+}
+
+.cards-section {
+    margin-top: -370px;  
+    position: relative;
+    z-index: 10;
+}
+
+.white-bg {
+    background: #ffffff;
+    height: 150px;
+    margin-top: -120px;  
+    position: relative;
+    z-index: 1;
+}
+
+.Faqs-details {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.words {
+    font-size: 14px;
+}
+
+.ship {
+    padding-top: 70px;
+}
+
+.order {
+    padding-top: 80px;
+}
+
+.last-b {
+    padding-top: 100px;
+}
+
+.track-bt {
+    color: black;
+    background-color: transparent;
+    padding: 9px 8px;
+    border: 2px solid;
+    border-radius: 4px;
+}
+
+.track-bt:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+}
+
+.order-bt {
+    color: black;
+    background-color: white;
+    padding: 9px 8px;
+    border: 2px solid;
+    border-radius: 4px;
+}
+
+.order-bt:hover {
+    background-color: black;
+    color: white;
+    transition: 1s;
+}
+
+.gett {
+    padding-top: 40px;
+    margin-left: 20px;
+}
+
+/* Card */
+.product-card {
+    width: 100%;
+    max-width: 500px;
+    background: transparent;
+}
+
+/* Image */
+.product-img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+/* Bottom panel */
+.product-info {
+    background: #eef0f3;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Text */
+.product-info h6 {
+    font-weight: 600;
+}
+
+.like-btn {
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+/* ── Main Heart SVG ── */
+.heart-icon {
+    width: 27px;
+    height: 38px;
+    transition: transform 0.3s ease;
+}
+
+.like-btn:active .heart-icon {
+    transform: scale(0.88);
+}
+
+/* outline path */
+.heart-outline {
+    fill: none;
+    stroke: red;
+    stroke-width: 2;
+    transition: opacity 0.3s;
+}
+
+/* filled path */
+.heart-fill {
+    fill: red;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+/* liked state */
+.like-btn.liked .heart-outline { 
+    opacity: 0; 
+}
+  
+.like-btn.liked .heart-fill    { 
+    opacity: 1; 
+}
+
+/* pop animation on like */
+.like-btn.liked .heart-icon {
+    animation: heartPop 0.35s cubic-bezier(0.36, 0.07, 0.19, 0.97) forwards;
+}
+
+@keyframes heartPop {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(1.35); }
+    70%  { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+/* ── Sparkle Mini Hearts ── */
+.sparkle {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    pointer-events: none;
+    opacity: 0;
+}
+
+.sparkle svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Sparkle 1 — top-center, slightly above */
+.sparkle-1 {
+    bottom: 30px;
+    left: 60%;
+    transform: translateX(-50%);
+}
+
+/* Sparkle 2 — top-center, slightly below sparkle-1 */
+.sparkle-2 {
+    bottom: 40px;
+    left: 60%;
+    transform: translateX(-50%);
+}
+
+.like-btn.liked .sparkle-1 {
+    animation: sparkleAnim1 0.6s ease-out 0.05s forwards;
+}
+
+.like-btn.liked .sparkle-2 {
+    animation: sparkleAnim2 0.6s ease-out 0.15s forwards;
+}
+
+/* Both fly to the left from top-center */
+@keyframes sparkleAnim1 {
+    0%   { opacity: 0; transform: translateX(-50%) translate(0, 0)     scale(0.3) rotate(-10deg); }
+    35%  { opacity: 1; transform: translateX(-50%) translate(-14px, -8px) scale(1.1) rotate(-20deg); }
+    100% { opacity: 0; transform: translateX(-50%) translate(-26px, -4px) scale(0.5) rotate(-30deg); }
+}
+
+@keyframes sparkleAnim2 {
+    0%   { opacity: 0; transform: translateX(-50%) translate(0, 0)      scale(0.3) rotate(5deg); }
+    35%  { opacity: 1; transform: translateX(-50%) translate(-12px, -6px) scale(1.0) rotate(-5deg); }
+    100% { opacity: 0; transform: translateX(-50%) translate(-22px, -2px) scale(0.5) rotate(-15deg); }
+}
+
+.heart-icon1 {
+    width: 50px;
+    height: 55px;
+    transition: transform 0.3s ease;
+}
+
+.like-btn:active .heart-icon1 {
+    transform: scale(0.88);
+}
+
+/* outline path */
+.heart-outline1 {
+    fill: none;
+    stroke: red;
+    stroke-width: 1.1;
+    transition: opacity 0.3s;
+}
+
+/* filled path */
+.heart-fill1 {
+    fill: red;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+/* liked state */
+.like-btn.liked .heart-outline1 { 
+    opacity: 0; 
+}
+
+.like-btn.liked .heart-fill1    { 
+    opacity: 1; 
+}
+
+/* pop animation on like */
+.like-btn.liked .heart-icon1 {
+    animation: heartPop 0.35s cubic-bezier(0.36, 0.07, 0.19, 0.97) forwards;
+}
+
+@keyframes heartPop {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(1.35); }
+    70%  { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+/* ── Sparkle Mini Hearts ── */
+.sparkle1 {
+    position: absolute;
+    width: 20px;
+    height: 15px;
+    pointer-events: none;
+    opacity: 0;
+}
+
+.sparkle1 svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Sparkle 1 — top-center, slightly above */
+.sparkle-3 {
+    bottom: 50px;
+    left: 60%;
+    transform: translateX(-50%);
+}
+
+/* Sparkle 2 — top-center, slightly below sparkle-1 */
+.sparkle-4 {
+    bottom: 60px;
+    left: 60%;
+    transform: translateX(-50%);
+}
+
+.like-btn.liked .sparkle-3 {
+    animation: sparkleAnim1 0.6s ease-out 0.05s forwards;
+}
+
+.like-btn.liked .sparkle-4 {
+    animation: sparkleAnim2 0.6s ease-out 0.15s forwards;
+}
+
+.order-bt-2 {
+    color: black;
+    background-color: #E0E0E0;
+    padding: 9px 8px;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+.order-bt-2:hover {
+    background-color: black;
+    color: white;
+    transition: 1s;
+}
+
+.slider-card-2 {
+    min-width: 240px;
+    scroll-snap-align: start;
+}
+
+.card-group {
+    gap: 20px;
+}
+
+.cartt {
+    font-size: 37px;
+}
+
+#cardSlider1,
+#cardSlider2,
+#cardSlider3 {
+    scrollbar-width: none;      
+    -ms-overflow-style: none; 
+}
+
+
+@media only screen and (max-width: 768px) {
+    /* Slider container */
+    #cardSlider1,
+    #cardSlider2,
+    #cardSlider3 {
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+    /* Each card snaps into place and shrinks to fit mobile */
+    .card.slider-card,
+    .card.slider-card1,
+    .card.slider-card2 {
+        min-width: 200px;
+        max-width: 200px;
+        scroll-snap-align: start;
+    }
+    /* Arrow buttons — smaller and repositioned */
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        padding: 0;
+        margin: 0px 10px;
+    }
+    .slider-btn1 {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        padding: 0;
+        margin: 0px 19px;
+    }
+    /* Section headings */
+    .container h2 {
+        font-size: 1.2rem;
+    }
+    .container p {
+        font-size: 0.85rem;
+    }
+    /* Card body text */
+    .card-body h6 {
+        font-size: 0.75rem;
+    }
+    .card-body span {
+        font-size: 0.75rem;
+    }
+    .heart-icon {
+        width: 20px;
+        height: 20px;
+    }
+    .heart-icon1 {
+        width: 37px;
+        height: 40px;
+    }
+    /* Cart icon */
+    .bi-cart {
+        font-size: 17px;
+    }
+    .cartt {
+        font-size: 29px;
+    }
+    .overall {
+        margin-top: 120px;
+    }
+    .title {
+        font-size: 30px;
+    }
+    .about-topic {
+        font-size: 40px;
+    }
+    .about-us {
+        flex-direction: column;
+    }
+    .Faqs-details {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .ship {
+        padding-top: 0px;
+    }
+    .order {
+        padding-top: 50px;
+    }
+    .last-b {
+        padding-top: 50px;
+    }
+    .about-hex {
+        padding: 20px 20px;
+    }
+    .in-touch-text {
+        font-size: 40px;
+    }
+    .Customer-support {
+        padding: 20px 20px;
+    }
+    .gett {
+        margin-left: 0px;
+    }
+    #cardSlider1,
+    #cardSlider2,
+    #cardSlider3 {
+        cursor: grab;
+        scrollbar-width: none;     
+        -ms-overflow-style: none; 
+    }
+
+    #cardSlider1.dragging,
+    #cardSlider2.dragging,
+    #cardSlider3.dragging {
+        cursor: grabbing;
+        scroll-behavior: auto;
+    }
+   
+    #cardSlider1 .card,
+    #cardSlider2 .card,
+    #cardSlider3 .card {
+        scroll-snap-align: start;
+        flex-shrink: 0;
+        min-width: 200px;
+        max-width: 200px;
+    }
+}
+
+
+@media only screen and (max-width: 992px) {
+    .ship {
+        padding-top: 40px;
+    }
+
+}
+

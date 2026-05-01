@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Product-detail</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="bootstrap-icons-1.11.3/bootstrap-icons-1.11.3/font/bootstrap-icons.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    </head>
+    <body style="background-color: #E0E0E0;">
+        <section class="navbar navbar-expand-lg navbar-dark fixed-top"  style="background-color: #D9D9D9;">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <img width="130px" src="img/Group 203.png">
+                </a>
+                <div class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#collapse-content">
+                    <!-- <span class="bi bi-list h2 text-dark"></span> -->
+                    <span class="bi bi-list h1 text-dark"></span>
+                </div>
+                <div class="navbar-collapse collapse" id="collapse-content">
+                    <ul class="navbar-nav  ms-auto">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link text-dark fw-bold">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item px-md-4">
+                            <a href="Men's Latest.html" class="nav-link text-dark fw-bold">
+                                Men's
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="Women's Latest.html" class="nav-link text-dark fw-bold">
+                                Women's
+                            </a>
+                        </li>
+                        <li class="nav-item px-md-4">
+                            <a href="Kid's Latest.html" class="nav-link text-dark fw-bold">
+                                Kid's
+                            </a>
+                        </li>
+                        <li>
+                            <a href="About-Us.html" class="nav-link text-dark fw-bold">
+                                About Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="Contact-Us.html" class="nav-link text-dark fw-bold px-md-4">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="container" style="margin-top: 150px;">
+            <h2 class="text-center fw-bold mb-3">
+                Classic Spring
+            </h2>
+            <div class="product-card mx-auto">
+                <img src="img/unsplash_dP6g1YJWQcA (12).png" alt="Classic Spring" class="product-img">
+                <div class="product-info d-flex justify-content-between align-items-center mt-3 py-5" style="background-color: #D9D9D9;">
+                    <div>
+                        <h4 class="mb-1">
+                            Classic Spring
+                        </h4>
+                        <h4 class="price mt-2 text-center">
+                            $100.00
+                        </h4>
+                    </div>
+
+                    <div class="icons">
+                        <div class="row g-0">
+                            <div class="col-6">
+                                <button class="like-btn" id="likeBtn" aria-label="Like">
+
+                                    <!-- Main heart -->
+                                    <svg class="heart-icon1" viewBox="0 0 32 30" xmlns="http://www.w3.org/2000/svg">
+                                        <!-- outline -->
+                                        <path class="heart-outline1"
+                                        d="M16 27 C16 27 3 18.5 3 10.5 A6.5 6.5 0 0 1 16 7.3 A6.5 6.5 0 0 1 29
+                                        10.5 C29 18.5 16 27 16 27Z"/>
+                                        <!-- fill -->
+                                        <path class="heart-fill1"
+                                        d="M16 27 C16 27 3 18.5 3 10.5 A6.5 6.5 0 0 1 16 7.3 A6.5 6.5 0 0 1 29
+                                        10.5 C29 18.5 16 27 16 27Z"/>
+                                    </svg>
+
+                                    <!-- Sparkle heart 1 -->
+                                    <span class="sparkle1 sparkle-3" aria-hidden="true">
+                                        <svg viewBox="0 0 32 30" xmlns="http://www.w3.org/2000/svg">
+                                            <path fill="#ff8fa3"
+                                                d="M16 27 C16 27 3 18.5 3 10.5 A6.5 6.5 0 0 1 16 7.3 A6.5 
+                                                6.5 0 0 1 29 10.5 C29 18.5 16 27 16 27Z"/>
+                                        </svg>
+                                    </span>
+
+                                    <!-- Sparkle heart 2 -->
+                                    <span class="sparkle1 sparkle-4" aria-hidden="true">
+                                        <svg viewBox="0 0 32 30" xmlns="http://www.w3.org/2000/svg">
+                                            <path fill="#ff4d6d"
+                                                d="M16 27 C16 27 3 18.5 3 10.5 A6.5 6.5 0 0 1 16 7.3 A6.5 6.5
+                                                0 0 1 29 10.5 C29 18.5 16 27 16 27Z"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="col-6 display-6">
+                                <a href="Cart-page.html" class="text-dark">
+                                    <i class="cartt bi bi-cart ps-2 fw-bold" style="cursor: pointer;"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <a href="Cart-page.html" class="d-flex justify-content-center mt-3 mb-5 text-decoration-none ">
+            <button class="order-bt-2 mb-3">
+                Proceed With Payment
+            </button>
+        </a>
+
+        <section class="container position-relative py-2" style="margin-bottom: 70px;">
+
+            <!-- Left Arrow -->
+            <button class="slider-btn1 left" onclick="slideLeft()">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <div id="cardSlider2" class="d-flex flex-nowrap overflow-auto">
+                <!-- CARD 1 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none">
+                        <img src="img/unsplash_dP6g1YJWQcA (12).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 2 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (11).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 3 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (13).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 4 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (22).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 5 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (25).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 6 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (27).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 7 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (23).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 8 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (24).png" class="card-img-top">
+                    </a>
+                </div>
+                <!-- CARD 9 -->
+                <div class="slider-card-2 me-3">
+                    <a href="" class="text-decoration-none text-dark">
+                        <img src="img/unsplash_dP6g1YJWQcA (26).png" class="card-img-top">
+                    </a>
+                </div>
+            </div>
+        
+            <!-- RIGHT ARROW -->
+            <button class="slider-btn1 right" onclick="slideRight()">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </section>
+
+        <footer class="footer">
+            <div class="container pt-5 footer-space">
+                <div class="row">
+                    <div class="col-md-3 mb-5">
+                        <a href="index.html">
+                            <img src="img/Group 203 (2).png" alt="logo" width="150px">
+                        </a>
+                        <div class="footer-detail">
+                            <div class="mt-3 text-decoration-none footer-details text-white">
+                                <span style="font-size: 14px; font-weight: bold;">
+                                    Address:
+                                </span> 
+                                <span style="font-size: 13px;">
+                                    Lahore Road, Sheikhupura
+                                </span> 
+                            </div>
+                            <div class="mt-2 text-decoration-none footer-details text-white">
+                                <span style="font-weight: bold;">
+                                    E-mail:
+                                </span>
+                                <a href="mailto:Adeshinaogbelade@gmail.com" style="font-size: 13px; color: white;">
+                                    Adeshinaogbelade@gmail.com
+                                </a>
+                            </div>
+                            <div class="mt-2 text-decoration-none footer-details text-white">
+                                <span style="font-weight: bold;">
+                                    Phone:
+                                </span> 
+                                <span>
+                                    +1(513) 480-3032
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="co col-md-8 justify-content-between mx-auto">
+                        <div class="col-md-3">
+                            <h1 class="footer-titles text-white">
+                                Shopping and Categories
+                            </h1>
+                            <div class="footer-detail">
+                                <a href="Men's Latest.html" class="mt-3 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Men's Shopping
+                                </a>
+                                <a href="Women's Latest.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Women's Shopping
+                                </a>
+                                <a href="Kid's Latest.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Kid's Shopping
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3 pb-3">
+                            <h1 class="footer-titles text-white">
+                            Useful Links
+                            </h1>
+                            <div class="footer-detail">
+                                <a href="index.html" class="mt-3 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Homepage
+                                </a>
+                                <a href="About-Us.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    About Us
+                                </a>
+                                <a href="" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Help
+                                </a>
+                                <a href="Contact-Us.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Contact Us
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <h1 class="footer-titles text-white">
+                                Help & Information
+                            </h1>
+                            <div class="footer-contact">
+                                <a href="Faqs.html" class="mt-3 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    FAQ’S
+                                </a>
+                                <a href="Cart-page.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Shipping
+                                </a>
+                                <a href="Order-tracking.html" class="mt-2 text-decoration-none footer-details text-white" style="font-size: 13px;">
+                                    Tracking Id
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pb-1" style="background-color: black">
+                <p class="text-center pt-3" style="font-size: 14px; color: white;">
+                    Copyright @ 2026
+                </p>
+            </div>
+        </footer>
+
+        <script>
+            // slide
+            const slider2 = document.getElementById("cardSlider2");
+
+            function getScrollAmount() {
+            const card = slider2.querySelector(".slider-card-2");
+            return card.offsetWidth + 16;
+            }
+
+            function slideRight() {
+            const maxScroll = slider2.scrollWidth - slider2.clientWidth;
+
+            if (slider2.scrollLeft + getScrollAmount() >= maxScroll) {
+                // Go back to start
+                slider2.scrollTo({
+                left: 0,
+                behavior: "smooth"
+                });
+            } else {
+                slider2.scrollBy({
+                left: getScrollAmount(),
+                behavior: "smooth"
+                });
+            }
+            }
+
+            function slideLeft() {
+            if (slider2.scrollLeft <= 0) {
+                // Go to end
+                slider2.scrollTo({
+                left: slider2.scrollWidth,
+                behavior: "smooth"
+                });
+            } else {
+                slider2.scrollBy({
+                left: -getScrollAmount(),
+                behavior: "smooth"
+                });
+            }
+            } 
+        </script>
+
+        <script>
+            document.querySelectorAll('.like-btn').forEach(btn => {
+            let liked = false;
+
+            btn.addEventListener('click', () => {
+                liked = !liked;
+                if (liked) {
+                btn.classList.remove('liked');
+                void btn.offsetWidth;
+                btn.classList.add('liked');
+                } else {
+                btn.classList.remove('liked');
+                }
+            });
+            });
+        </script>
+
+        <script>
+            // Only enable drag/touch scroll on mobile (768px and below)
+            if (window.innerWidth <= 768) {
+
+                ['cardSlider1', 'cardSlider2', 'cardSlider3'].forEach(id => {
+                const slider = document.getElementById(id);
+                if (!slider) return;
+
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+
+                slider.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    slider.classList.add('dragging');
+                    startX = e.pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                });
+
+                slider.addEventListener('mouseleave', () => {
+                    isDown = false;
+                    slider.classList.remove('dragging');
+                });
+
+                slider.addEventListener('mouseup', () => {
+                    isDown = false;
+                    slider.classList.remove('dragging');
+                });
+
+                slider.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - slider.offsetLeft;
+                    const walk = (x - startX) * 1.5;
+                    slider.scrollLeft = scrollLeft - walk;
+                });
+
+                // Touch swipe
+                slider.addEventListener('touchstart', (e) => {
+                    startX = e.touches[0].pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                }, { passive: true });
+
+                slider.addEventListener('touchmove', (e) => {
+                    const x = e.touches[0].pageX - slider.offsetLeft;
+                    const walk = (x - startX) * 1.5;
+                    slider.scrollLeft = scrollLeft - walk;
+                }, { passive: true });
+                });
+            }
+        </script>
+
+        <script src="bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+    </body>
+</html>
